@@ -1,0 +1,15 @@
+[project]
+name = "nyc-taxi-analytics"
+version = "1.0.0"
+description = "NYC Taxi Analytics — Pipeline completo DuckDB + ML + FastAPI + React"
+requires-python = ">=3.11"
+dependencies = [
+    "duckdb>=1.1.0",
+    "pandas>=2.2.0",
+    "numpy>=2.0.0",
+    "scikit-learn>=1.5.0",
+    "fastapi>=0.115.0",
+    "uvicorn>=0.30.0",
+    "pyarrow>=17.0.0",
+    "pydantic>=2.0.0",
+]
